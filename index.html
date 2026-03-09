@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="components.css" />
+</head>
+<body>
+
+<div class="app-layout">
+
+  <!-- ════════════════════════════════════════════
+       SIDEBAR
+       ════════════════════════════════════════════ -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <rect width="28" height="28" rx="6" fill="var(--color-primary-600)"/>
+        <path d="M8 14h12M14 8v12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="sidebar-logo">Nexus</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Main</div>
+        <a href="#" class="sidebar-link is-active">
+          <svg class="sidebar-link-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/></svg>
+          Dashboard
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg class="sidebar-link-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/></svg>
+          Projects
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg class="sidebar-link-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/></svg>
+          Team
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg class="sidebar-link-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm2 10a1 1 0 10-2 0v3a1 1 0 102 0v-3zm2-3a1 1 0 011 1v5a1 1 0 11-2 0v-5a1 1 0 011-1zm4-1a1 1 0 10-2 0v7a1 1 0 102 0V8z" clip-rule="evenodd"/></svg>
+          Reports
+        </a>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Workspace</div>
+        <a href="#" class="sidebar-link">
+          <svg class="sidebar-link-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5z"/><path d="M15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"/></svg>
+          Messages
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg class="sidebar-link-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 4a3 3 0 00-3 3v6a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H5zm-1 9v-1h5v2H5a1 1 0 01-1-1zm7 1h4a1 1 0 001-1v-1h-5v2zm0-4h5V8h-5v2zM9 8H4v2h5V8z" clip-rule="evenodd"/></svg>
+          Database
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg class="sidebar-link-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/></svg>
+          Settings
+        </a>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="flex items-center gap-3">
+        <div class="avatar avatar-sm" style="background: var(--color-primary-500)">SB</div>
+        <div>
+          <div style="font-size: var(--font-size-sm); font-weight: var(--font-weight-medium); color: var(--color-neutral-800)">Sachin B.</div>
+          <div style="font-size: var(--font-size-xs); color: var(--color-neutral-500)">Admin</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ════════════════════════════════════════════
+       MAIN CONTENT
+       ════════════════════════════════════════════ -->
+  <div class="app-main">
+
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="navbar-left">
+        <div class="navbar-breadcrumb">
+          <a href="#">Home</a>
+          <span class="navbar-breadcrumb-sep">/</span>
+          <span class="navbar-breadcrumb-current">Design System</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <div class="navbar-search">
+          <svg class="navbar-search-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" d="M11.5 7a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zm-.82 4.74a6 6 0 111.06-1.06l3.04 3.04a.75.75 0 11-1.06 1.06l-3.04-3.04z"/></svg>
+          <input type="search" placeholder="Search... (Ctrl+K)" />
+        </div>
+        <button class="notification-bell" title="Notifications">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"/></svg>
+          <span class="notification-dot"></span>
+        </button>
+        <label class="toggle" title="Toggle dark mode">
+          <input type="checkbox" class="toggle-input" id="theme-toggle" />
+          <span class="toggle-track"></span>
+        </label>
+      </div>
+    </header>
+
+    <main class="app-content">
+
+      <!-- ── Page Header ── -->
+      <div class="page-header">
+        <h1 class="page-title">Enterprise Design System</h1>
+        <p class="page-subtitle">A comprehensive component library for enterprise-grade applications</p>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           SECTION: KPI Cards
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <h3 class="mb-4">Key Metrics</h3>
+        <div class="grid grid-cols-4 gap-4">
+          <div class="stat-card">
+            <div class="stat-label">Total Revenue</div>
+            <div class="stat-value">$48.2K</div>
+            <div class="stat-change up">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M7 3l4 5H3l4-5z"/></svg>
+              12.5% from last month
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Active Users</div>
+            <div class="stat-value">2,847</div>
+            <div class="stat-change up">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M7 3l4 5H3l4-5z"/></svg>
+              8.1% from last month
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Completion Rate</div>
+            <div class="stat-value">94.2%</div>
+            <div class="stat-change up">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M7 3l4 5H3l4-5z"/></svg>
+              2.3% from last month
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Open Issues</div>
+            <div class="stat-value">23</div>
+            <div class="stat-change down">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M7 11l4-5H3l4 5z"/></svg>
+              4 fewer than last week
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Buttons
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Buttons</h4></div>
+          <div class="card-body">
+            <div class="mb-4">
+              <p class="text-sm text-muted mb-3">Variants</p>
+              <div class="flex flex-wrap gap-3 items-center">
+                <button class="btn btn-primary">Primary</button>
+                <button class="btn btn-secondary">Secondary</button>
+                <button class="btn btn-danger">Danger</button>
+                <button class="btn btn-success">Success</button>
+                <button class="btn btn-ghost">Ghost</button>
+                <button class="btn btn-link">Link</button>
+              </div>
+            </div>
+            <hr class="divider" />
+            <div class="mb-4">
+              <p class="text-sm text-muted mb-3">Sizes</p>
+              <div class="flex flex-wrap gap-3 items-center">
+                <button class="btn btn-primary btn-xs">Extra Small</button>
+                <button class="btn btn-primary btn-sm">Small</button>
+                <button class="btn btn-primary">Default</button>
+                <button class="btn btn-primary btn-lg">Large</button>
+              </div>
+            </div>
+            <hr class="divider" />
+            <div class="mb-4">
+              <p class="text-sm text-muted mb-3">States</p>
+              <div class="flex flex-wrap gap-3 items-center">
+                <button class="btn btn-primary">Normal</button>
+                <button class="btn btn-primary" disabled>Disabled</button>
+                <button class="btn btn-secondary">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>
+                  With Icon
+                </button>
+              </div>
+            </div>
+            <hr class="divider" />
+            <div>
+              <p class="text-sm text-muted mb-3">Button Group</p>
+              <div class="btn-group">
+                <button class="btn btn-secondary">Day</button>
+                <button class="btn btn-secondary" style="background: var(--color-neutral-100)">Week</button>
+                <button class="btn btn-secondary">Month</button>
+                <button class="btn btn-secondary">Year</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Form Controls
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Form Controls</h4></div>
+          <div class="card-body">
+            <div class="grid grid-cols-2 gap-6">
+              <div>
+                <div class="form-group">
+                  <label class="form-label form-label-required">Full Name</label>
+                  <input type="text" class="form-input" placeholder="Enter your name" value="Sachin Bhavsar" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Email</label>
+                  <div class="input-group">
+                    <svg class="input-group-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" transform="scale(0.8)"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" transform="scale(0.8)"/></svg>
+                    <input type="email" class="form-input" placeholder="you@company.com" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Department</label>
+                  <select class="form-input form-select">
+                    <option value="">Select department...</option>
+                    <option>Engineering</option>
+                    <option>Design</option>
+                    <option>Product</option>
+                    <option>Marketing</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Error State</label>
+                  <input type="text" class="form-input is-invalid" value="bad-email" />
+                  <p class="form-error">Please enter a valid email address.</p>
+                </div>
+              </div>
+              <div>
+                <div class="form-group">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-input" placeholder="Type your message..." rows="3"></textarea>
+                  <p class="form-hint">Max 500 characters.</p>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Disabled Input</label>
+                  <input type="text" class="form-input" disabled value="Cannot edit this" />
+                </div>
+                <div class="form-group">
+                  <p class="form-label">Options</p>
+                  <div class="flex flex-col gap-2">
+                    <label class="form-check">
+                      <input type="checkbox" class="form-check-input" checked /> Enable notifications
+                    </label>
+                    <label class="form-check">
+                      <input type="checkbox" class="form-check-input" /> Subscribe to newsletter
+                    </label>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <p class="form-label">Priority</p>
+                  <div class="flex gap-4">
+                    <label class="form-check">
+                      <input type="radio" name="priority" class="form-check-input" checked /> Low
+                    </label>
+                    <label class="form-check">
+                      <input type="radio" name="priority" class="form-check-input" /> Medium
+                    </label>
+                    <label class="form-check">
+                      <input type="radio" name="priority" class="form-check-input" /> High
+                    </label>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <p class="form-label">Toggle Switch</p>
+                  <label class="toggle">
+                    <input type="checkbox" class="toggle-input" checked />
+                    <span class="toggle-track"></span>
+                    <span style="font-size: var(--font-size-sm); color: var(--color-neutral-700)">Auto-save enabled</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Badges & Alerts
+           ══════════════════════════════════════ -->
+      <div class="grid grid-cols-2 gap-6 mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Badges</h4></div>
+          <div class="card-body">
+            <div class="flex flex-wrap gap-3 mb-4">
+              <span class="badge badge-neutral">Neutral</span>
+              <span class="badge badge-primary">Primary</span>
+              <span class="badge badge-success">Success</span>
+              <span class="badge badge-warning">Warning</span>
+              <span class="badge badge-danger">Danger</span>
+              <span class="badge badge-info">Info</span>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <span class="badge badge-success badge-dot">Active</span>
+              <span class="badge badge-warning badge-dot">Pending</span>
+              <span class="badge badge-danger badge-dot">Offline</span>
+              <span class="badge badge-neutral badge-dot">Draft</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Avatars</h4></div>
+          <div class="card-body">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="avatar avatar-xs" style="background: var(--color-danger-500)">A</div>
+              <div class="avatar avatar-sm" style="background: var(--color-warning-500)">BK</div>
+              <div class="avatar avatar-md" style="background: var(--color-success-500)">CL</div>
+              <div class="avatar avatar-lg" style="background: var(--color-info-500)">DM</div>
+              <div class="avatar avatar-xl" style="background: var(--color-primary-500)">EF</div>
+            </div>
+            <p class="text-sm text-muted mb-2">Avatar Group</p>
+            <div class="avatar-group">
+              <div class="avatar avatar-md" style="background: #6366f1">AB</div>
+              <div class="avatar avatar-md" style="background: #ec4899">CD</div>
+              <div class="avatar avatar-md" style="background: #f59e0b">EF</div>
+              <div class="avatar avatar-md" style="background: #10b981">GH</div>
+              <div class="avatar avatar-md" style="background: var(--color-neutral-400); font-size: var(--font-size-xs)">+5</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alerts -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Alerts</h4></div>
+          <div class="card-body flex flex-col gap-3">
+            <div class="alert alert-info">
+              <svg class="alert-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+              <div class="alert-content">
+                <div class="alert-title">New Update Available</div>
+                <div>Version 2.4.0 is ready to install with new features and improvements.</div>
+              </div>
+              <button class="alert-close">&times;</button>
+            </div>
+            <div class="alert alert-success">
+              <svg class="alert-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+              <div class="alert-content">
+                <div class="alert-title">Deployment Successful</div>
+                <div>Your changes have been deployed to production.</div>
+              </div>
+              <button class="alert-close">&times;</button>
+            </div>
+            <div class="alert alert-warning">
+              <svg class="alert-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+              <div class="alert-content">
+                <div class="alert-title">API Rate Limit Warning</div>
+                <div>You've used 85% of your API quota for this billing cycle.</div>
+              </div>
+              <button class="alert-close">&times;</button>
+            </div>
+            <div class="alert alert-danger">
+              <svg class="alert-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>
+              <div class="alert-content">
+                <div class="alert-title">Connection Failed</div>
+                <div>Unable to reach the database server. Please check your connection.</div>
+              </div>
+              <button class="alert-close">&times;</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Tabs
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Tabs</h4></div>
+          <div class="card-body">
+            <div class="tabs" data-tabs="demo-tabs">
+              <button class="tab is-active" data-tab="overview">Overview</button>
+              <button class="tab" data-tab="analytics">Analytics</button>
+              <button class="tab" data-tab="settings">Settings</button>
+              <button class="tab" data-tab="logs">Logs</button>
+            </div>
+            <div data-tab-panels="demo-tabs">
+              <div class="tab-panel is-active" data-panel="overview">
+                <p>This is the overview panel. Tabs provide a clean way to organize related content into separate views.</p>
+              </div>
+              <div class="tab-panel" data-panel="analytics">
+                <p>Analytics content with charts and data visualizations would go here.</p>
+              </div>
+              <div class="tab-panel" data-panel="settings">
+                <p>Application and user settings can be configured in this panel.</p>
+              </div>
+              <div class="tab-panel" data-panel="logs">
+                <p>System and application logs with filtering capabilities.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Accordion
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Accordion</h4></div>
+          <div class="card-body">
+            <p class="text-sm text-muted mb-3">Default (exclusive — one open at a time)</p>
+            <div class="accordion mb-6" data-exclusive>
+              <div class="accordion-item is-open">
+                <button class="accordion-trigger">
+                  What is the Enterprise Design System?
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-body">
+                    A comprehensive set of reusable components, design tokens, and guidelines that ensure consistency across enterprise applications. It includes buttons, forms, tables, navigation patterns, and more — all built with accessibility and theming in mind.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  How do I customize the color palette?
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-body">
+                    Override the CSS custom properties in <code>tokens.css</code>. All color values use a consistent scale from 50 to 900. Change the primary palette values and every component updates automatically. Dark mode tokens are scoped under <code>[data-theme="dark"]</code>.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  Does it support dark mode?
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-body">
+                    Yes. Toggle the dark mode switch in the top-right navbar. The system uses <code>data-theme</code> attributes and CSS custom properties so all tokens invert automatically — no extra classes needed on individual components.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  What about accessibility?
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-body">
+                    Components follow WAI-ARIA patterns with proper focus management, keyboard navigation, and semantic markup. Color contrast ratios meet WCAG 2.1 AA standards across both light and dark themes.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <hr class="divider" />
+
+            <p class="text-sm text-muted mb-3">Separated variant with icons (multi-open)</p>
+            <div class="accordion accordion-separated">
+              <div class="accordion-item is-open">
+                <button class="accordion-trigger">
+                  <div class="accordion-trigger-content">
+                    <div class="accordion-trigger-icon" style="background: var(--color-primary-50); color: var(--color-primary-600);">
+                      <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/></svg>
+                    </div>
+                    <div class="accordion-trigger-text">
+                      <div class="accordion-trigger-title">General Settings</div>
+                      <div class="accordion-trigger-desc">App name, timezone, language preferences</div>
+                    </div>
+                  </div>
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-body">
+                    <div class="form-group">
+                      <label class="form-label">Application Name</label>
+                      <input type="text" class="form-input" value="Nexus Enterprise" />
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                      <label class="form-label">Timezone</label>
+                      <select class="form-input form-select">
+                        <option>UTC-8 Pacific Time</option>
+                        <option>UTC-5 Eastern Time</option>
+                        <option>UTC+0 GMT</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  <div class="accordion-trigger-content">
+                    <div class="accordion-trigger-icon" style="background: var(--color-success-50); color: var(--color-success-600);">
+                      <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 8a6 6 0 01-7.743 5.743L10 14l-1 1-1 1H6v2H2v-4l4.257-4.257A6 6 0 1118 8zm-6-4a1 1 0 100 2 2 2 0 012 2 1 1 0 102 0 4 4 0 00-4-4z" clip-rule="evenodd"/></svg>
+                    </div>
+                    <div class="accordion-trigger-text">
+                      <div class="accordion-trigger-title">Security</div>
+                      <div class="accordion-trigger-desc">Authentication, SSO, and access controls</div>
+                    </div>
+                  </div>
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-body">
+                    <div class="flex flex-col gap-3">
+                      <label class="toggle">
+                        <input type="checkbox" class="toggle-input" checked />
+                        <span class="toggle-track"></span>
+                        <span style="font-size: var(--font-size-sm); color: var(--color-neutral-700)">Two-factor authentication</span>
+                      </label>
+                      <label class="toggle">
+                        <input type="checkbox" class="toggle-input" />
+                        <span class="toggle-track"></span>
+                        <span style="font-size: var(--font-size-sm); color: var(--color-neutral-700)">SSO enforcement</span>
+                      </label>
+                      <label class="toggle">
+                        <input type="checkbox" class="toggle-input" checked />
+                        <span class="toggle-track"></span>
+                        <span style="font-size: var(--font-size-sm); color: var(--color-neutral-700)">Session timeout (30 min)</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  <div class="accordion-trigger-content">
+                    <div class="accordion-trigger-icon" style="background: var(--color-warning-50); color: var(--color-warning-600);">
+                      <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"/></svg>
+                    </div>
+                    <div class="accordion-trigger-text">
+                      <div class="accordion-trigger-title">Notifications</div>
+                      <div class="accordion-trigger-desc">Email, push, and in-app notification rules</div>
+                    </div>
+                  </div>
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-body">
+                    <div class="flex flex-col gap-3">
+                      <label class="form-check"><input type="checkbox" class="form-check-input" checked /> Email digests</label>
+                      <label class="form-check"><input type="checkbox" class="form-check-input" checked /> Push notifications</label>
+                      <label class="form-check"><input type="checkbox" class="form-check-input" /> SMS alerts (critical only)</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Expandable Panels
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Expandable Panels</h4></div>
+          <div class="card-body">
+            <div class="expand-panel-group">
+              <div class="expand-panel is-open">
+                <div class="expand-panel-header">
+                  <div class="expand-panel-header-left">
+                    <span class="expand-panel-status success"></span>
+                    <div>
+                      <div class="expand-panel-title">API Gateway</div>
+                      <div class="expand-panel-subtitle">All endpoints operational</div>
+                    </div>
+                  </div>
+                  <div class="expand-panel-header-right">
+                    <span class="badge badge-success">Healthy</span>
+                    <svg class="expand-panel-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                  </div>
+                </div>
+                <div class="expand-panel-content">
+                  <div class="expand-panel-body">
+                    <div class="grid grid-cols-3 gap-4">
+                      <div>
+                        <div class="text-xs text-muted mb-1">Uptime</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">99.98%</div>
+                      </div>
+                      <div>
+                        <div class="text-xs text-muted mb-1">Avg Response</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">42ms</div>
+                      </div>
+                      <div>
+                        <div class="text-xs text-muted mb-1">Requests / min</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">1,247</div>
+                      </div>
+                    </div>
+                    <div class="mt-4">
+                      <div class="text-xs text-muted mb-1">Throughput</div>
+                      <div class="progress"><div class="progress-bar success" style="width: 72%"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="expand-panel">
+                <div class="expand-panel-header">
+                  <div class="expand-panel-header-left">
+                    <span class="expand-panel-status warning"></span>
+                    <div>
+                      <div class="expand-panel-title">Database Cluster</div>
+                      <div class="expand-panel-subtitle">Replica lag detected on node-3</div>
+                    </div>
+                  </div>
+                  <div class="expand-panel-header-right">
+                    <span class="badge badge-warning">Degraded</span>
+                    <svg class="expand-panel-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                  </div>
+                </div>
+                <div class="expand-panel-content">
+                  <div class="expand-panel-body">
+                    <div class="grid grid-cols-3 gap-4">
+                      <div>
+                        <div class="text-xs text-muted mb-1">Connections</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">184 / 200</div>
+                      </div>
+                      <div>
+                        <div class="text-xs text-muted mb-1">Query Latency</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">8.3ms</div>
+                      </div>
+                      <div>
+                        <div class="text-xs text-muted mb-1">Replica Lag</div>
+                        <div class="font-semibold" style="color: var(--color-warning-600)">320ms</div>
+                      </div>
+                    </div>
+                    <div class="mt-4">
+                      <div class="text-xs text-muted mb-1">Connection Pool</div>
+                      <div class="progress"><div class="progress-bar warning" style="width: 92%"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="expand-panel">
+                <div class="expand-panel-header">
+                  <div class="expand-panel-header-left">
+                    <span class="expand-panel-status danger"></span>
+                    <div>
+                      <div class="expand-panel-title">Email Service</div>
+                      <div class="expand-panel-subtitle">SMTP connection timeout</div>
+                    </div>
+                  </div>
+                  <div class="expand-panel-header-right">
+                    <span class="badge badge-danger">Outage</span>
+                    <svg class="expand-panel-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                  </div>
+                </div>
+                <div class="expand-panel-content">
+                  <div class="expand-panel-body">
+                    <div class="alert alert-danger" style="margin-bottom: var(--space-3);">
+                      <svg class="alert-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>
+                      <div class="alert-content">
+                        SMTP provider is unreachable. Emails queued for retry. Last successful delivery: 47 minutes ago.
+                      </div>
+                    </div>
+                    <div class="flex gap-2">
+                      <button class="btn btn-sm btn-danger">Retry Now</button>
+                      <button class="btn btn-sm btn-secondary">View Queue (23)</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="expand-panel">
+                <div class="expand-panel-header">
+                  <div class="expand-panel-header-left">
+                    <span class="expand-panel-status info"></span>
+                    <div>
+                      <div class="expand-panel-title">CDN / Static Assets</div>
+                      <div class="expand-panel-subtitle">Cache hit ratio nominal</div>
+                    </div>
+                  </div>
+                  <div class="expand-panel-header-right">
+                    <span class="badge badge-info">Operational</span>
+                    <svg class="expand-panel-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                  </div>
+                </div>
+                <div class="expand-panel-content">
+                  <div class="expand-panel-body">
+                    <div class="grid grid-cols-3 gap-4">
+                      <div>
+                        <div class="text-xs text-muted mb-1">Cache Hit Rate</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">96.4%</div>
+                      </div>
+                      <div>
+                        <div class="text-xs text-muted mb-1">Bandwidth</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">2.4 TB/day</div>
+                      </div>
+                      <div>
+                        <div class="text-xs text-muted mb-1">Edge Locations</div>
+                        <div class="font-semibold" style="color: var(--color-neutral-900)">42 active</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Table
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header">
+            <h4 class="card-title">Data Table</h4>
+            <button class="btn btn-primary btn-sm">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 2v10M2 7h10"/></svg>
+              Add Record
+            </button>
+          </div>
+          <div class="table-container" style="border: none; border-radius: 0;">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Role</th>
+                  <th>Status</th>
+                  <th>Last Active</th>
+                  <th>Progress</th>
+                  <th class="text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="flex items-center gap-3">
+                      <div class="avatar avatar-sm" style="background: #6366f1">AJ</div>
+                      <div>
+                        <div class="font-medium" style="color: var(--color-neutral-900)">Alex Johnson</div>
+                        <div class="text-xs text-muted">alex@company.com</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Lead Engineer</td>
+                  <td><span class="badge badge-success badge-dot">Active</span></td>
+                  <td class="text-muted">2 min ago</td>
+                  <td>
+                    <div class="flex items-center gap-2">
+                      <div class="progress" style="width: 100px;"><div class="progress-bar" style="width: 78%"></div></div>
+                      <span class="text-xs text-muted">78%</span>
+                    </div>
+                  </td>
+                  <td class="text-right">
+                    <div class="dropdown" style="display: inline-block;">
+                      <button class="btn btn-ghost btn-icon btn-xs" data-dropdown-trigger>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="3" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="8" cy="13" r="1.5"/></svg>
+                      </button>
+                      <div class="dropdown-menu" style="right: 0; left: auto;">
+                        <button class="dropdown-item">Edit</button>
+                        <button class="dropdown-item">View Profile</button>
+                        <div class="dropdown-divider"></div>
+                        <button class="dropdown-item" style="color: var(--color-danger-600);">Remove</button>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="flex items-center gap-3">
+                      <div class="avatar avatar-sm" style="background: #ec4899">SM</div>
+                      <div>
+                        <div class="font-medium" style="color: var(--color-neutral-900)">Sarah Miller</div>
+                        <div class="text-xs text-muted">sarah@company.com</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Product Designer</td>
+                  <td><span class="badge badge-success badge-dot">Active</span></td>
+                  <td class="text-muted">15 min ago</td>
+                  <td>
+                    <div class="flex items-center gap-2">
+                      <div class="progress" style="width: 100px;"><div class="progress-bar success" style="width: 95%"></div></div>
+                      <span class="text-xs text-muted">95%</span>
+                    </div>
+                  </td>
+                  <td class="text-right">
+                    <div class="dropdown" style="display: inline-block;">
+                      <button class="btn btn-ghost btn-icon btn-xs" data-dropdown-trigger>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="3" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="8" cy="13" r="1.5"/></svg>
+                      </button>
+                      <div class="dropdown-menu" style="right: 0; left: auto;">
+                        <button class="dropdown-item">Edit</button>
+                        <button class="dropdown-item">View Profile</button>
+                        <div class="dropdown-divider"></div>
+                        <button class="dropdown-item" style="color: var(--color-danger-600);">Remove</button>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="flex items-center gap-3">
+                      <div class="avatar avatar-sm" style="background: #f59e0b">RK</div>
+                      <div>
+                        <div class="font-medium" style="color: var(--color-neutral-900)">Ravi Kumar</div>
+                        <div class="text-xs text-muted">ravi@company.com</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Backend Developer</td>
+                  <td><span class="badge badge-warning badge-dot">Away</span></td>
+                  <td class="text-muted">3 hours ago</td>
+                  <td>
+                    <div class="flex items-center gap-2">
+                      <div class="progress" style="width: 100px;"><div class="progress-bar warning" style="width: 42%"></div></div>
+                      <span class="text-xs text-muted">42%</span>
+                    </div>
+                  </td>
+                  <td class="text-right">
+                    <div class="dropdown" style="display: inline-block;">
+                      <button class="btn btn-ghost btn-icon btn-xs" data-dropdown-trigger>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="3" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="8" cy="13" r="1.5"/></svg>
+                      </button>
+                      <div class="dropdown-menu" style="right: 0; left: auto;">
+                        <button class="dropdown-item">Edit</button>
+                        <button class="dropdown-item">View Profile</button>
+                        <div class="dropdown-divider"></div>
+                        <button class="dropdown-item" style="color: var(--color-danger-600);">Remove</button>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="flex items-center gap-3">
+                      <div class="avatar avatar-sm" style="background: #10b981">LW</div>
+                      <div>
+                        <div class="font-medium" style="color: var(--color-neutral-900)">Lisa Wang</div>
+                        <div class="text-xs text-muted">lisa@company.com</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>DevOps Engineer</td>
+                  <td><span class="badge badge-danger badge-dot">Offline</span></td>
+                  <td class="text-muted">2 days ago</td>
+                  <td>
+                    <div class="flex items-center gap-2">
+                      <div class="progress" style="width: 100px;"><div class="progress-bar danger" style="width: 18%"></div></div>
+                      <span class="text-xs text-muted">18%</span>
+                    </div>
+                  </td>
+                  <td class="text-right">
+                    <div class="dropdown" style="display: inline-block;">
+                      <button class="btn btn-ghost btn-icon btn-xs" data-dropdown-trigger>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="3" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="8" cy="13" r="1.5"/></svg>
+                      </button>
+                      <div class="dropdown-menu" style="right: 0; left: auto;">
+                        <button class="dropdown-item">Edit</button>
+                        <button class="dropdown-item">View Profile</button>
+                        <div class="dropdown-divider"></div>
+                        <button class="dropdown-item" style="color: var(--color-danger-600);">Remove</button>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card-footer flex justify-between items-center">
+            <span class="text-sm text-muted">Showing 1-4 of 48 results</span>
+            <div class="pagination">
+              <button class="pagination-btn" disabled>&laquo;</button>
+              <button class="pagination-btn is-active">1</button>
+              <button class="pagination-btn">2</button>
+              <button class="pagination-btn">3</button>
+              <button class="pagination-btn">...</button>
+              <button class="pagination-btn">12</button>
+              <button class="pagination-btn">&raquo;</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Modal, Progress, Toast Demos
+           ══════════════════════════════════════ -->
+      <div class="grid grid-cols-2 gap-6 mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Modal & Toast</h4></div>
+          <div class="card-body flex flex-col gap-3">
+            <div class="flex gap-3">
+              <button class="btn btn-primary" data-modal-open="demo-modal">Open Modal</button>
+            </div>
+            <hr class="divider" />
+            <p class="text-sm text-muted mb-2">Toast Notifications</p>
+            <div class="flex flex-wrap gap-2">
+              <button class="btn btn-sm btn-secondary" onclick="showToast('Operation completed successfully!', 'success')">Success Toast</button>
+              <button class="btn btn-sm btn-secondary" onclick="showToast('Something went wrong.', 'danger')">Error Toast</button>
+              <button class="btn btn-sm btn-secondary" onclick="showToast('Check your connection.', 'warning')">Warning Toast</button>
+              <button class="btn btn-sm btn-secondary" onclick="showToast('New features available.', 'info')">Info Toast</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Progress & Loading</h4></div>
+          <div class="card-body">
+            <p class="text-sm text-muted mb-2">Progress Bars</p>
+            <div class="flex flex-col gap-3 mb-6">
+              <div>
+                <div class="flex justify-between mb-1">
+                  <span class="text-xs font-medium">Upload</span>
+                  <span class="text-xs text-muted">73%</span>
+                </div>
+                <div class="progress"><div class="progress-bar" style="width:73%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1">
+                  <span class="text-xs font-medium">Storage</span>
+                  <span class="text-xs text-muted">45%</span>
+                </div>
+                <div class="progress"><div class="progress-bar success" style="width:45%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1">
+                  <span class="text-xs font-medium">CPU Usage</span>
+                  <span class="text-xs text-muted">91%</span>
+                </div>
+                <div class="progress"><div class="progress-bar danger" style="width:91%"></div></div>
+              </div>
+            </div>
+            <hr class="divider" />
+            <p class="text-sm text-muted mb-3">Skeleton Loader</p>
+            <div class="flex items-center gap-3 mb-3">
+              <div class="skeleton skeleton-avatar"></div>
+              <div style="flex: 1;">
+                <div class="skeleton skeleton-title"></div>
+                <div class="skeleton skeleton-text" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="skeleton skeleton-text" style="width: 100%;"></div>
+            <div class="skeleton skeleton-text" style="width: 90%;"></div>
+            <div class="skeleton skeleton-text" style="width: 70%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Color Palette
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Color Palette</h4></div>
+          <div class="card-body">
+            <div class="mb-6">
+              <p class="text-sm font-semibold mb-3">Primary</p>
+              <div class="flex gap-2">
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-50); border-radius:var(--radius-md); border:1px solid var(--border-color);"></div>
+                  <span class="text-xs text-muted">50</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-100); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">100</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-200); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">200</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-300); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">300</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-400); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">400</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-500); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">500</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-600); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">600</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-700); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">700</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-800); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">800</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-primary-900); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">900</span>
+                </div>
+              </div>
+            </div>
+            <div class="mb-6">
+              <p class="text-sm font-semibold mb-3">Semantic</p>
+              <div class="flex gap-4">
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-success-500); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">Success</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-warning-500); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">Warning</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-danger-500); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">Danger</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-info-500); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">Info</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <p class="text-sm font-semibold mb-3">Neutrals</p>
+              <div class="flex gap-2">
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-0); border-radius:var(--radius-md); border:1px solid var(--border-color);"></div>
+                  <span class="text-xs text-muted">0</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-100); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">100</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-200); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">200</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-300); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">300</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-400); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">400</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-500); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">500</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-600); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">600</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-700); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">700</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-800); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">800</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-900); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">900</span>
+                </div>
+                <div style="flex:1; text-align:center;">
+                  <div style="height:48px; background:var(--color-neutral-950); border-radius:var(--radius-md);"></div>
+                  <span class="text-xs text-muted">950</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Typography
+           ══════════════════════════════════════ -->
+      <section class="mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Typography</h4></div>
+          <div class="card-body">
+            <div class="flex flex-col gap-4">
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">4xl / 36</span>
+                <h1 style="margin:0">Heading One</h1>
+              </div>
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">3xl / 30</span>
+                <h2 style="margin:0">Heading Two</h2>
+              </div>
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">2xl / 24</span>
+                <h3 style="margin:0">Heading Three</h3>
+              </div>
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">xl / 20</span>
+                <h4 style="margin:0">Heading Four</h4>
+              </div>
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">lg / 18</span>
+                <h5 style="margin:0">Heading Five</h5>
+              </div>
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">md / 16</span>
+                <h6 style="margin:0">Heading Six</h6>
+              </div>
+              <hr class="divider" />
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">base / 14</span>
+                <p style="margin:0; color: var(--color-neutral-900)">Body text — the quick brown fox jumps over the lazy dog.</p>
+              </div>
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">sm / 13</span>
+                <p class="text-sm" style="margin:0; color: var(--color-neutral-900)">Small text — used for secondary information and metadata.</p>
+              </div>
+              <div class="flex items-end gap-6">
+                <span class="text-xs text-muted" style="width: 60px">xs / 12</span>
+                <p class="text-xs" style="margin:0; color: var(--color-neutral-900)">Extra small text — captions, timestamps, and fine print.</p>
+              </div>
+              <hr class="divider" />
+              <div>
+                <span class="text-xs text-muted">Code</span>
+                <div class="mt-2">
+                  Inline: <code>const x = 42;</code>
+                </div>
+                <pre class="mt-2"><code>function greet(name: string): string {
+  return `Hello, ${name}!`;
+}</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════
+           SECTION: Spacing & Shadows
+           ══════════════════════════════════════ -->
+      <div class="grid grid-cols-2 gap-6 mb-8">
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Spacing Scale</h4></div>
+          <div class="card-body">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">4px</span>
+                <div style="height: 12px; width: var(--space-1); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">8px</span>
+                <div style="height: 12px; width: var(--space-2); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">12px</span>
+                <div style="height: 12px; width: var(--space-3); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">16px</span>
+                <div style="height: 12px; width: var(--space-4); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">24px</span>
+                <div style="height: 12px; width: var(--space-6); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">32px</span>
+                <div style="height: 12px; width: var(--space-8); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">48px</span>
+                <div style="height: 12px; width: var(--space-12); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-muted" style="width: 50px">64px</span>
+                <div style="height: 12px; width: var(--space-16); background: var(--color-primary-400); border-radius: 2px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h4 class="card-title">Elevation / Shadows</h4></div>
+          <div class="card-body">
+            <div class="flex flex-col gap-4">
+              <div style="padding: var(--space-4); border-radius: var(--radius-lg); box-shadow: var(--shadow-xs); border: 1px solid var(--border-color);">
+                <span class="text-sm font-medium">shadow-xs</span>
+                <span class="text-xs text-muted ml-2">Subtle elevation</span>
+              </div>
+              <div style="padding: var(--space-4); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+                <span class="text-sm font-medium">shadow-sm</span>
+                <span class="text-xs text-muted ml-2">Cards, inputs</span>
+              </div>
+              <div style="padding: var(--space-4); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                <span class="text-sm font-medium">shadow-md</span>
+                <span class="text-xs text-muted ml-2">Dropdowns, popovers</span>
+              </div>
+              <div style="padding: var(--space-4); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                <span class="text-sm font-medium">shadow-lg</span>
+                <span class="text-xs text-muted ml-2">Modals, dialogs</span>
+              </div>
+              <div style="padding: var(--space-4); border-radius: var(--radius-lg); box-shadow: var(--shadow-xl);">
+                <span class="text-sm font-medium">shadow-xl</span>
+                <span class="text-xs text-muted ml-2">Floating panels</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════
+     MODAL DEMO
+     ════════════════════════════════════════════ -->
+<div class="modal-overlay" id="demo-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title">Create New Project</h3>
+      <button class="modal-close" data-modal-close>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M15 5L5 15M5 5l10 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label class="form-label form-label-required">Project Name</label>
+        <input type="text" class="form-input" placeholder="e.g. Marketing Dashboard" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Description</label>
+        <textarea class="form-input" rows="3" placeholder="Brief description of the project..."></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Team</label>
+        <select class="form-input form-select">
+          <option value="">Assign a team...</option>
+          <option>Engineering</option>
+          <option>Design</option>
+          <option>Marketing</option>
+        </select>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-modal-close>Cancel</button>
+      <button class="btn btn-primary" data-modal-close>Create Project</button>
+    </div>
+  </div>
+</div>
+
+<script src="components.js"></script>
+</body>
+</html>
